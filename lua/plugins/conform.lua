@@ -1,5 +1,7 @@
-local opts = {
-  formatter_by_ft = {},
+return {
+  opts = {
+    formatters_by_ft = {
+      lua = { 'stylua' },
+    },
+  },
 }
-
-return opts

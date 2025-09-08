@@ -1,6 +1,8 @@
-local opts = {
-  ensure_installed = {
+return {
+  opts = {
+    ensure_installed = {
+      'stylua',
+      'lua-language-server',
+    },
   },
 }
-
-return opts
